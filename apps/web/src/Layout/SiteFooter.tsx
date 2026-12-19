@@ -10,7 +10,7 @@ export const SiteFooter = () => (
     }}
   >
     <Container className="d-flex flex-wrap justify-content-between align-items-center gap-2">
-      <span>© {new Date().getFullYear()} LiftLedger</span>
+      <span>© {new Date().getFullYear()} Strengthbase</span>
       <Link to="/privacy" style={{ color: "var(--color-text-muted)" }}>
         Privacy Policy
       </Link>

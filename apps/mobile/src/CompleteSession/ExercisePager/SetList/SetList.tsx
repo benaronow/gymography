@@ -3,8 +3,8 @@ import {
   Exercise,
   Set,
   getCompletedSessionsInProgram,
-} from "@liftledger/shared";
-import { useProgram } from "@liftledger/api-client";
+} from "@strengthbase/shared";
+import { useProgram } from "@strengthbase/api-client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ScrollView, View } from "react-native";
 import { Text, TouchableRipple, useTheme } from "react-native-paper";

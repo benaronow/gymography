@@ -6,8 +6,8 @@ import {
   View,
 } from "react-native";
 import { useAuth0 } from "react-native-auth0";
-import { useAuth0Profile, useCreateUser } from "@liftledger/api-client";
-import type { TimerSettings } from "@liftledger/shared";
+import { useAuth0Profile, useCreateUser } from "@strengthbase/api-client";
+import type { TimerSettings } from "@strengthbase/shared";
 import {
   ActivityIndicator,
   Button,

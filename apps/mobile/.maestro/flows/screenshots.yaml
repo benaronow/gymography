@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Not a test — a screenshot bootstrapper. Seeds the E2E user with the rich
 # "showcase" program (a deep Push/Pull/Legs run with climbing lifts, a long
 # streak, and a fresh current session) and signs in, then hands the app back to

@@ -3,8 +3,8 @@ import { Pressable, StyleSheet, View } from "react-native";
 import {
   useTimerSettings,
   useUpdateTimerSettings,
-} from "@liftledger/api-client";
-import type { TimerAlarm } from "@liftledger/shared";
+} from "@strengthbase/api-client";
+import type { TimerAlarm } from "@strengthbase/shared";
 import {
   setAudioModeAsync,
   useAudioPlayer,

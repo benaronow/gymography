@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Log one WARMUP set as completed at the given WEIGHT x REPS. Identical dialog
 # dance to logSet.yaml, but targets the warmup chip row. Params: SET (0-based
 # index within the exercise's warmups), WEIGHT, REPS.

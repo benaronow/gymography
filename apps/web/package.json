@@ -1,5 +1,5 @@
 {
-  "name": "@liftledger/web",
+  "name": "@strengthbase/web",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -13,8 +13,8 @@
   },
   "dependencies": {
     "@auth0/auth0-react": "^2.2.4",
-    "@liftledger/api-client": "*",
-    "@liftledger/shared": "*",
+    "@strengthbase/api-client": "*",
+    "@strengthbase/shared": "*",
     "axios": "^1.7.9",
     "bootstrap": "5.3.8",
     "dayjs": "^1.11.13",

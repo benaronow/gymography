@@ -5,7 +5,7 @@ import {
   isFullySkipped,
   programWorkoutDays,
   startOfDay,
-} from "@liftledger/shared";
+} from "@strengthbase/shared";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 

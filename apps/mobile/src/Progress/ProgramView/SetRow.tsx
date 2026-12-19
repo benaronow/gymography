@@ -1,4 +1,4 @@
-import { Set, getUnitLabel } from "@liftledger/shared";
+import { Set, getUnitLabel } from "@strengthbase/shared";
 import { Pressable, View } from "react-native";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { Text, useTheme } from "react-native-paper";

@@ -1,4 +1,4 @@
-import { useCurrentSession } from "@liftledger/api-client";
+import { useCurrentSession } from "@strengthbase/api-client";
 import { useNavigation } from "@react-navigation/native";
 import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { MaterialCommunityIcons } from "@expo/vector-icons";

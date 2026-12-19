@@ -1,4 +1,4 @@
-import { useDeleteMe, useMe } from "@liftledger/api-client";
+import { useDeleteMe, useMe } from "@strengthbase/api-client";
 import { useState } from "react";
 import { View } from "react-native";
 import { useAuth0 } from "react-native-auth0";

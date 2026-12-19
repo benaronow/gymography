@@ -1,4 +1,4 @@
-import { useAddGym, useGymOptions } from "@liftledger/api-client";
+import { useAddGym, useGymOptions } from "@strengthbase/api-client";
 import { ReactNode } from "react";
 import { SearchableSelect } from "./SearchableSelect";
 

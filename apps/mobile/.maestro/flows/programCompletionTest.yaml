@@ -1,5 +1,5 @@
-appId: app.liftledger.mobile
-# Test 1 from LiftLedger Test.pdf, built up week by week. Logs each week's
+appId: app.strengthbase.client
+# Test 1 from Strengthbase Test.pdf, built up week by week. Logs each week's
 # "Actual" against the seeded W1 program and asserts the app's carried-forward
 # "Initial" values at the start of each later week (progression check).
 #   W1: edited completes + skips.

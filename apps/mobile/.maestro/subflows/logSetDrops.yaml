@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Log one working set with an optional note and up to two dropsets, then
 # complete it. Same dialog as logSet.yaml plus the "+ Add dropset" rows. Empty
 # string params skip that piece. The number pad covers the dialog's action row,

@@ -1,4 +1,4 @@
-import type { CompletedExercise } from "@liftledger/shared";
+import type { CompletedExercise } from "@strengthbase/shared";
 import type { lineDataItem } from "react-native-gifted-charts";
 
 export type ChartPoint = lineDataItem & {

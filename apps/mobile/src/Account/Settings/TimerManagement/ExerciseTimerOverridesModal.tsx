@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Pressable, View } from "react-native";
-import { useTimerSettings, useUpdateTimerSettings } from "@liftledger/api-client";
+import { useTimerSettings, useUpdateTimerSettings } from "@strengthbase/api-client";
 import { Button, Icon, Text, useTheme } from "react-native-paper";
 import { ConfirmationDialog } from "../../../components/ConfirmationDialog";
 import { ExerciseNameSelect } from "../../../components/ExerciseNameSelect";

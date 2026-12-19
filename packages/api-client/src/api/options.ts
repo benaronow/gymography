@@ -1,5 +1,5 @@
 import { mutate } from "swr";
-import type { RenameScope, User } from "@liftledger/shared";
+import type { RenameScope, User } from "@strengthbase/shared";
 import { useGet, usePut, usePatch, useDelete } from "../fetcher";
 import { useCurrentUserId } from "./me";
 import { propagateUserToCaches } from "./users";

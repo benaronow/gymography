@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Add an add-on exercise via FAB -> Edit Exercises -> insert row. The exercise
 # is inserted at position POS (the add-row above the exercise currently at that
 # 0-based index; use the day's exercise count to append at the end).

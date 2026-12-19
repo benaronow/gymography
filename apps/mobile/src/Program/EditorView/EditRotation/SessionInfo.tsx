@@ -1,5 +1,5 @@
-import { useProgram } from "@liftledger/api-client";
-import { Session } from "@liftledger/shared";
+import { useProgram } from "@strengthbase/api-client";
+import { Session } from "@strengthbase/shared";
 import { useNavigation } from "@react-navigation/native";
 import { Text, useTheme } from "react-native-paper";
 import { FONT } from "../../../theme";

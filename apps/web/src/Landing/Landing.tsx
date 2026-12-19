@@ -25,8 +25,8 @@ export const Landing = () => (
   <>
     <section className={styles.hero}>
       <Container className={styles.heroContent}>
-        <img src="/icon.png" alt="LiftLedger logo" className={styles.logo} />
-        <h1 className={styles.wordmark}>LiftLedger</h1>
+        <img src="/icon.png" alt="Strengthbase logo" className={styles.logo} />
+        <h1 className={styles.wordmark}>Strengthbase</h1>
         <p className={styles.tagline}>Log anything and everything.</p>
         <div className={styles.badge} aria-label="Coming soon on the App Store">
           <FaApple className={styles.badgeIcon} aria-hidden="true" />

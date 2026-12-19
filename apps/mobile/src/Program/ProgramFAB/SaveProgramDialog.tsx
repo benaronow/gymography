@@ -3,7 +3,7 @@ import {
   useMe,
   useStartProgram,
   useUpdateUserProgram,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { useNavigation } from "@react-navigation/native";
 import { useSnackbar } from "../../providers/SnackbarProvider";
 import { ConfirmationDialog } from "../../components/ConfirmationDialog";

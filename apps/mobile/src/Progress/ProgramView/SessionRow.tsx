@@ -1,4 +1,4 @@
-import { Exercise, Session } from "@liftledger/shared";
+import { Exercise, Session } from "@strengthbase/shared";
 import dayjs from "dayjs";
 import { AppTextInput } from "../../components/inputs";
 import { GymSelect } from "../../components/GymSelect";

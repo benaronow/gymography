@@ -1,4 +1,4 @@
-import { getNewSetsFromLatest } from "@liftledger/shared";
+import { getNewSetsFromLatest } from "@strengthbase/shared";
 import { useEffect, useState } from "react";
 import {
   useProgram,
@@ -6,7 +6,7 @@ import {
   useMe,
   useAddGym,
   useUpdateUserProgram,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { ConfirmationDialog } from "../../components/ConfirmationDialog";
 import { SearchableSelect } from "../../components/SearchableSelect";
 

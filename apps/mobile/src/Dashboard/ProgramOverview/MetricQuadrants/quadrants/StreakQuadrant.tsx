@@ -1,8 +1,8 @@
-import { Program } from "@liftledger/shared";
+import { Program } from "@strengthbase/shared";
 import { useState } from "react";
 import { LayoutChangeEvent, Pressable } from "react-native";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
-import { useProgramSummaries } from "@liftledger/api-client";
+import { useProgramSummaries } from "@strengthbase/api-client";
 import { useTheme } from "react-native-paper";
 import { ContinuousBar } from "../ContinuousBar";
 import { Quadrant } from "./Quadrant";

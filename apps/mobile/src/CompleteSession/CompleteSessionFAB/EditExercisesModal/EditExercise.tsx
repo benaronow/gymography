@@ -1,11 +1,11 @@
-import { Exercise, getUpdatedExercise } from "@liftledger/shared";
+import { Exercise, getUpdatedExercise } from "@strengthbase/shared";
 import { Dispatch, SetStateAction, useCallback, useMemo } from "react";
 import { View } from "react-native";
 import {
   CurrentExercisesState,
   useCompletedExercises,
   useCurrentSession,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { EquipmentSelect } from "../../../components/EquipmentSelect";
 import { ExerciseNameSelect } from "../../../components/ExerciseNameSelect";
 import { UnitSelect } from "../../../components/UnitSelect";

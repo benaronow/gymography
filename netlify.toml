@@ -1,4 +1,4 @@
-# Netlify build config for the LiftLedger marketing site (apps/web).
+# Netlify build config for the Strengthbase marketing site (apps/web).
 # This is a yarn workspace monorepo, so the build runs from the repo root and
 # publishes the Vite output in apps/web/dist.
 [build]

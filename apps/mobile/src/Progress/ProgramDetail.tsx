@@ -1,7 +1,7 @@
 import {
   useHistoricalProgram,
   useProgramSummaries,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { RouteProp, useRoute } from "@react-navigation/native";
 import { View } from "react-native";
 import { Text, useTheme } from "react-native-paper";

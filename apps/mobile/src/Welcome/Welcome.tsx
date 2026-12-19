@@ -52,7 +52,7 @@ export const Welcome = () => {
         padding: SPACING.xl,
       }}
     >
-      <Text style={{ fontSize: 32, fontWeight: "700" }}>LiftLedger</Text>
+      <Text style={{ fontSize: 32, fontWeight: "700" }}>Strengthbase</Text>
       <Button
         mode="contained"
         onPress={onLogin}

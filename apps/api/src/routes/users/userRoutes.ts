@@ -1,5 +1,5 @@
 import type { FastifyInstance } from "fastify";
-import type { User } from "@liftledger/shared";
+import type { User } from "@strengthbase/shared";
 import { authorizeCaller } from "../../auth";
 import { listUsers } from "./listUsers";
 import { createUser } from "./createUser";

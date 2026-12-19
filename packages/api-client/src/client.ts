@@ -33,7 +33,7 @@ export const initApiClient = ({ baseURL, getToken }: InitApiClientOptions) => {
 export const getApiClient = (): AxiosInstance => {
   if (!client) {
     throw new Error(
-      "@liftledger/api-client: initApiClient() must be called before any hook or mutation.",
+      "@strengthbase/api-client: initApiClient() must be called before any hook or mutation.",
     );
   }
   return client;

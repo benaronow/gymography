@@ -14,7 +14,7 @@ primary_region = 'iad'
   PORT = '4000'
 
 [http_service]
-  internal_port = 8080
+  internal_port = 4000
   force_https = true
   auto_stop_machines = 'off'
   auto_start_machines = true

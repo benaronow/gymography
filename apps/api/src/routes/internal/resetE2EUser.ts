@@ -1,11 +1,11 @@
 import type { FastifyReply } from "fastify";
-import UserModel from "@liftledger/shared/models/user";
-import ProgramModel from "@liftledger/shared/models/program";
+import UserModel from "@strengthbase/shared/models/user";
+import ProgramModel from "@strengthbase/shared/models/program";
 import {
   DEFAULT_EXERCISE_NAMES,
   DEFAULT_EXERCISE_EQUIPMENT,
   DEFAULT_UNITS,
-} from "@liftledger/shared";
+} from "@strengthbase/shared";
 import { env } from "../../env";
 
 const LBS = "lbs";

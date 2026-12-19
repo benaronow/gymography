@@ -1,6 +1,6 @@
 import type { FastifyReply } from "fastify";
-import UserModel from "@liftledger/shared/models/user";
-import type { User } from "@liftledger/shared";
+import UserModel from "@strengthbase/shared/models/user";
+import type { User } from "@strengthbase/shared";
 
 export const createUser = async ({
   reply,

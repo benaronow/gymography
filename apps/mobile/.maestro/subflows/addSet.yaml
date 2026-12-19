@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Add an add-on set (the "+" in the Sets header, enabled once an exercise is
 # fully complete) at WEIGHT x REPS. Same dialog as logSet; the new set pre-fills
 # from the last set's values. Params: WEIGHT, REPS.

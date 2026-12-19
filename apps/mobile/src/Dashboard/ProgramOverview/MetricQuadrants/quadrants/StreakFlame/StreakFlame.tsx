@@ -1,11 +1,11 @@
-import { Program } from "@liftledger/shared";
+import { Program } from "@strengthbase/shared";
 import { View } from "react-native";
 import { SPACING } from "../../../../../theme";
 import { getStreakHeat } from "../StreakQuadrant";
 import { FlameTongue, MAX_TONGUE_HEIGHT, TONGUE_WIDTH } from "./FlameTongue";
 import { getStreak, withCurrentProgram } from "../getStreak";
 import { useAppActive } from "../../PulseProvider";
-import { useProgramSummaries } from "@liftledger/api-client";
+import { useProgramSummaries } from "@strengthbase/api-client";
 
 const GAP = SPACING.lg;
 const BAR_INSET = SPACING.sm;

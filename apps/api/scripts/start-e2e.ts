@@ -20,7 +20,7 @@ const main = async () => {
   const { connectMongo } = await import("../src/db");
   const { build } = await import("../src/build");
   const { env } = await import("../src/env");
-  const UserModel = (await import("@liftledger/shared/models/user")).default;
+  const UserModel = (await import("@strengthbase/shared/models/user")).default;
 
   await connectMongo(env.MONGODB_URI);
 
@@ -34,7 +34,7 @@ const main = async () => {
     { auth0Id: env.E2E_TEST_AUTH0_ID },
     {
       $setOnInsert: {
-        email: "e2e@liftledger.app",
+        email: "e2e@strengthbase.app",
         username: "e2e",
         fullName: "E2E Test User",
         timer: { settings: { presets: {} } },

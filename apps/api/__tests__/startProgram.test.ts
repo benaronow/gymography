@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeAll, afterAll, afterEach } from "vitest";
-import UserModel from "@liftledger/shared/models/user";
-import ProgramModel from "@liftledger/shared/models/program";
+import UserModel from "@strengthbase/shared/models/user";
+import ProgramModel from "@strengthbase/shared/models/program";
 import { startDb, stopDb, clearDb, buildTestApp } from "./helpers";
 
 const makeUser = () => ({

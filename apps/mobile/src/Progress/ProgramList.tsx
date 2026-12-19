@@ -1,4 +1,4 @@
-import { useMe, useProgramSummaries } from "@liftledger/api-client";
+import { useMe, useProgramSummaries } from "@strengthbase/api-client";
 import { useNavigation } from "@react-navigation/native";
 import dayjs from "dayjs";
 import { useMemo } from "react";

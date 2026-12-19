@@ -1,5 +1,5 @@
 {
-  "name": "@liftledger/api",
+  "name": "@strengthbase/api",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -18,7 +18,7 @@
   "dependencies": {
     "@fastify/cors": "^11.0.1",
     "@fastify/jwt": "^10.0.0",
-    "@liftledger/shared": "*",
+    "@strengthbase/shared": "*",
     "fastify": "^5.2.1",
     "get-jwks": "^11.0.0",
     "mongoose": "^9.1.2"

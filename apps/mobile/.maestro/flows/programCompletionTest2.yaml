@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Program completion, part 2: the session-screen behaviors the Test-1 flow
 # (programCompletionTest.yaml) does not touch. Runs the seeded 2-rotation
 # "part2" program (2 sessions x 2 exercises, BB Bench/BB Squat seeded WITH

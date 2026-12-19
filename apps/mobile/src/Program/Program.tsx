@@ -3,7 +3,7 @@ import {
   useHistoricalProgram,
   useProgram,
   useMe,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { RouteProp, useRoute } from "@react-navigation/native";
 import { LogoSpinner } from "../components/LogoSpinner";
 import type { TabParamList } from "../RootNavigator/types";

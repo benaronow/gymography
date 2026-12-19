@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 ---
 # Authenticate as the dedicated E2E user via the dev-build "E2E Sign In" button,
 # which calls Auth0 password-realm login under the hood (no browser sheet).

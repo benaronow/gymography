@@ -3,7 +3,7 @@ import {
   Set,
   buildProgramWithSessionExercises,
   findLatestOccurrence,
-} from "@liftledger/shared";
+} from "@strengthbase/shared";
 import { useEffect, useState } from "react";
 import {
   useProgram,
@@ -12,7 +12,7 @@ import {
   useSetTimerEnd,
   useTimerSettings,
   useUpdateUserProgram,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { ConfirmationDialog } from "../../../../components/ConfirmationDialog";
 import { EditSet } from "./EditSet";
 import { SetKind } from "../SetList";

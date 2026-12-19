@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import type { Program, ProgramSummary, WorkoutDay } from "@liftledger/shared";
+import type { Program, ProgramSummary, WorkoutDay } from "@strengthbase/shared";
 import {
   getMaxProgramStreak,
   getRestDaysRemaining,

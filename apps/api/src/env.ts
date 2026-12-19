@@ -39,7 +39,7 @@ export const env = {
     return optional("AUTH0_CLIENT_ID");
   },
   // The native (Expo) Auth0 application. Used so mobile-originated verification
-  // emails are sent from the "LiftLedger - Mobile" client (matching sender +
+  // emails are sent from the "Strengthbase - Mobile" client (matching sender +
   // post-verification redirect) rather than the web client.
   get AUTH0_MOBILE_CLIENT_ID() {
     return optional("AUTH0_MOBILE_CLIENT_ID");

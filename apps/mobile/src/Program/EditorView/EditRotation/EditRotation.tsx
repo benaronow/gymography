@@ -3,8 +3,8 @@ import {
   useCompletedExercises,
   useMe,
   useAddGym,
-} from "@liftledger/api-client";
-import { Session, getNewSetsFromLatest } from "@liftledger/shared";
+} from "@strengthbase/api-client";
+import { Session, getNewSetsFromLatest } from "@strengthbase/shared";
 import { Fragment, useEffect, useState } from "react";
 import { View } from "react-native";
 import { SearchableSelect } from "../../../components/SearchableSelect";

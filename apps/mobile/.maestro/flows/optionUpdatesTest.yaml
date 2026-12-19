@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Exercise-options rename regression: all 12 cases of {Exercises, Equipment,
 # Gyms, Units} x {"Just the list" | "This program too" | "All history too"},
 # against the seeded "options" fixture — one fully-completed historical program

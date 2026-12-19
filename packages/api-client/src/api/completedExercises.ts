@@ -1,5 +1,5 @@
 import { mutate } from "swr";
-import type { CompletedExercisesResponse } from "@liftledger/shared";
+import type { CompletedExercisesResponse } from "@strengthbase/shared";
 import { useGet } from "../fetcher";
 import { useCurrentUserId } from "./me";
 import { useCallback } from "react";

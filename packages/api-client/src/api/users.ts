@@ -1,5 +1,5 @@
 import { mutate } from "swr";
-import type { User } from "@liftledger/shared";
+import type { User } from "@strengthbase/shared";
 import { usePost } from "../fetcher";
 import { ME_BASE_PATH } from "./me";
 

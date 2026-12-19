@@ -26,11 +26,11 @@ const withDevelopmentTeam: ConfigPlugin<string> = (config, teamId) =>
 // Reverse-DNS app id. react-native-auth0 hardcodes its native callback scheme
 // to `{BUNDLE_ID}.auth0` (NativeWebAuthProvider), so the Auth0 dashboard's
 // allowed callback/logout URLs must be:
-//   app.liftledger.mobile.auth0://{AUTH0_DOMAIN}/ios/{BUNDLE_ID}/callback
-//   app.liftledger.mobile.auth0://{AUTH0_DOMAIN}/android/{BUNDLE_ID}/callback
+//   app.strengthbase.client.auth0://{AUTH0_DOMAIN}/ios/{BUNDLE_ID}/callback
+//   app.strengthbase.client.auth0://{AUTH0_DOMAIN}/android/{BUNDLE_ID}/callback
 // We don't pass a customScheme to the plugin so its Info.plist registration
 // defaults to the same `{BUNDLE_ID}.auth0` scheme the runtime uses.
-const BUNDLE_ID = "app.liftledger.mobile";
+const BUNDLE_ID = "app.strengthbase.client";
 
 const AUTH0_DOMAIN = process.env.EXPO_PUBLIC_AUTH0_DOMAIN;
 
@@ -41,9 +41,9 @@ const AUTH0_DOMAIN = process.env.EXPO_PUBLIC_AUTH0_DOMAIN;
 export default ({ config }: ConfigContext): ExpoConfig => {
   const expoConfig: ExpoConfig = {
     ...config,
-    name: "LiftLedger",
-    slug: "liftledger",
-    owner: "liftledger",
+    name: "Strengthbase",
+    slug: "strengthbase",
+    owner: "benaronow227",
     version: "1.0.0",
     orientation: "portrait",
     icon: "./assets/icon.png",
@@ -52,7 +52,7 @@ export default ({ config }: ConfigContext): ExpoConfig => {
     extra: {
       ...config.extra,
       eas: {
-        projectId: "07ddf7be-e66c-4aa8-b47c-32fd2c4da423",
+        projectId: "d5fd8dd6-ee61-4077-8713-0c872165ffe9",
       },
     },
     ios: {

@@ -1,5 +1,5 @@
 import type { FastifyReply, FastifyRequest } from "fastify";
-import UserModel from "@liftledger/shared/models/user";
+import UserModel from "@strengthbase/shared/models/user";
 
 declare module "@fastify/jwt" {
   interface FastifyJWT {

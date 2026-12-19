@@ -1,4 +1,4 @@
-import { useRemoveUnit, useUnitOptions } from "@liftledger/api-client";
+import { useRemoveUnit, useUnitOptions } from "@strengthbase/api-client";
 import { UnitSelect } from "../../../components/UnitSelect";
 import { ManageOptions } from "./ManageOptions";
 

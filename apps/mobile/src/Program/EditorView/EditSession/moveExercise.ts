@@ -1,4 +1,4 @@
-import { Exercise } from "@liftledger/shared";
+import { Exercise } from "@strengthbase/shared";
 
 // Workout-added (`addedOn`) exercises are hidden from the program editor, so an
 // exercise's position in the visible list differs from its position in the full

@@ -1,5 +1,5 @@
 import { mutate } from "swr";
-import type { Program, ProgramSummary, User } from "@liftledger/shared";
+import type { Program, ProgramSummary, User } from "@strengthbase/shared";
 import { useGet, usePost, usePut, useDelete } from "../fetcher";
 import { useMe, useCurrentUserId, refreshMe } from "./me";
 import { propagateUserToCaches } from "./users";

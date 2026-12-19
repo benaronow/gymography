@@ -1,4 +1,4 @@
-import { useProgram } from "@liftledger/api-client";
+import { useProgram } from "@strengthbase/api-client";
 import { useNavigation } from "@react-navigation/native";
 import { useState } from "react";
 import { View } from "react-native";

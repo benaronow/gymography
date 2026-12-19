@@ -1,7 +1,7 @@
 import { useCallback, useState } from "react";
 import { View } from "react-native";
 import { useAuth0 } from "react-native-auth0";
-import { useResendVerification } from "@liftledger/api-client";
+import { useResendVerification } from "@strengthbase/api-client";
 import { Button, Text, useTheme } from "react-native-paper";
 import { SPACING } from "../theme";
 import { useSnackbar } from "../providers/SnackbarProvider";

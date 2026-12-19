@@ -1,8 +1,8 @@
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { useNavigation } from "@react-navigation/native";
 import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
-import type { Exercise } from "@liftledger/shared";
-import { isExerciseComplete } from "@liftledger/api-client";
+import type { Exercise } from "@strengthbase/shared";
+import { isExerciseComplete } from "@strengthbase/api-client";
 import { useState } from "react";
 import { Pressable, View } from "react-native";
 import { Badge } from "../../components/Badge";

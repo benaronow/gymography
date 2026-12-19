@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Skip one set (doc "Skip"). Param: SET (0-based index within the exercise).
 ---
 - tapOn:

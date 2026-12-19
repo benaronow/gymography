@@ -1,4 +1,4 @@
-import { ProgramSummary } from "@liftledger/shared";
+import { ProgramSummary } from "@strengthbase/shared";
 import dayjs from "dayjs";
 import { useEffect } from "react";
 import { Pressable, StyleSheet, View } from "react-native";

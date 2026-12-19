@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Program creation regression: drives the Program tab's Create Program editor
 # from a clean account (no programs, no gyms) through every creation-time
 # behavior:

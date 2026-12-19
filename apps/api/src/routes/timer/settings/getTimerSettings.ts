@@ -1,5 +1,5 @@
 import type { FastifyReply } from "fastify";
-import UserModel from "@liftledger/shared/models/user";
+import UserModel from "@strengthbase/shared/models/user";
 
 export const getTimerSettings = async ({
   reply,

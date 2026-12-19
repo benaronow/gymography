@@ -1,5 +1,5 @@
 import type { FastifyReply } from "fastify";
-import UserModel from "@liftledger/shared/models/user";
+import UserModel from "@strengthbase/shared/models/user";
 import type { AuthedUser } from "../../auth";
 import { getAuth0Token, RATE_LIMIT_MESSAGE } from "../../auth0Management";
 import { env } from "../../env";

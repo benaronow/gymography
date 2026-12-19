@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Switch the CURRENT session's gym via FAB -> Change Gym. This must run BEFORE
 # any set in the session is logged: the "Change Gym" action is hidden once the
 # session has started (a set is completed/skipped), i.e. `!isSessionStarted`.

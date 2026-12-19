@@ -1,4 +1,4 @@
-import { Program, isFullySkipped } from "@liftledger/shared";
+import { Program, isFullySkipped } from "@strengthbase/shared";
 import { SegmentedBar } from "../SegmentedBar";
 import { Quadrant } from "./Quadrant";
 

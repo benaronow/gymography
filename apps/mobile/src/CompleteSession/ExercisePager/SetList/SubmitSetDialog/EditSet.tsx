@@ -3,12 +3,12 @@ import {
   Set,
   findLatestOccurrence,
   getUnitLabel,
-} from "@liftledger/shared";
+} from "@strengthbase/shared";
 import { Dispatch, SetStateAction, useMemo } from "react";
 import { Pressable, View } from "react-native";
 import { Text, useTheme } from "react-native-paper";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
-import { useCompletedExercises } from "@liftledger/api-client";
+import { useCompletedExercises } from "@strengthbase/api-client";
 import { AppTextInput, NumberInput } from "../../../../components/inputs";
 import { FONT, SPACING } from "../../../../theme";
 import { SetKind } from "../SetList";

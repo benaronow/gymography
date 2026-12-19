@@ -1,4 +1,4 @@
-import { useMe, useUpdateMyUsername } from "@liftledger/api-client";
+import { useMe, useUpdateMyUsername } from "@strengthbase/api-client";
 import { isAxiosError } from "axios";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ProfileTextInput } from "../profileInputs";

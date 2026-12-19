@@ -1,10 +1,10 @@
 import { Container } from "react-bootstrap";
 
-const SUPPORT_EMAIL = "support@liftledger.app";
+const SUPPORT_EMAIL = "support@strengthbase.app";
 
 export const Support = () => (
   <Container style={{ maxWidth: 760, padding: "3.5rem 1rem 4rem" }}>
-    <h1>LiftLedger Support</h1>
+    <h1>Strengthbase Support</h1>
     <p>
       Need help, hit a bug, or have a feature request? We&apos;re happy to help.
       Email us and we&apos;ll get back to you as soon as we can.
@@ -44,9 +44,9 @@ export const Support = () => (
       <a href="/privacy">Privacy Policy</a> for the full details.
     </p>
 
-    <h3>What devices does LiftLedger support?</h3>
+    <h3>What devices does Strengthbase support?</h3>
     <p>
-      LiftLedger is available for iPhone. Your programs and logs are tied to
+      Strengthbase is available for iPhone. Your programs and logs are tied to
       your account, so they stay in sync across sign-ins.
     </p>
 

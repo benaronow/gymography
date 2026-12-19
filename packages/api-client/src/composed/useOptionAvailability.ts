@@ -1,4 +1,4 @@
-import { Exercise } from "@liftledger/shared";
+import { Exercise } from "@strengthbase/shared";
 import { useCallback } from "react";
 import { useExerciseNameOptions } from "../api/exerciseNameOptions";
 import { useEquipmentOptions } from "../api/equipmentOptions";
