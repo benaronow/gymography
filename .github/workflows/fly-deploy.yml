@@ -1,0 +1,49 @@
+# Deploys the API (apps/api) to Fly on pushes to main that touch the API or
+# anything its Docker image is built from. Runs the API test suite first and
+# only deploys if it passes.
+#
+# Requires the repository secret FLY_API_TOKEN: an app-scoped deploy token from
+#   fly tokens create deploy -a strengthbase
+name: Deploy API to Fly
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/api/**"
+      - "packages/shared/**"
+      - "Dockerfile"
+      - ".dockerignore"
+      - "fly.toml"
+      - "package.json"
+      - "yarn.lock"
+      - ".github/workflows/fly-deploy.yml"
+  workflow_dispatch: # allow a manual run from the Actions tab
+
+# One deploy at a time; a newer push waits for the running one to finish.
+concurrency:
+  group: fly-deploy
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24 # matches the Dockerfile's node:24-slim
+          cache: yarn
+      - run: yarn install --frozen-lockfile
+      - run: yarn workspace @strengthbase/api typecheck
+      - run: yarn workspace @strengthbase/api test:run
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: superfly/flyctl-actions/setup-flyctl@master
+      - run: flyctl deploy --remote-only
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
