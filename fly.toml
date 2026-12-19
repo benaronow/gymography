@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for gymography on 2026-12-18T16:45:42Z
+# fly.toml app configuration file generated for strengthbase on 2026-12-19T03:05:49Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'gymography'
+app = 'strengthbase'
 primary_region = 'iad'
 
 [build]
