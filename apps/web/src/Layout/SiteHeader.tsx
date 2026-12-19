@@ -29,7 +29,7 @@ export const SiteHeader = () => (
             letterSpacing: "-0.02em",
           }}
         >
-          LiftLedger
+          Strengthbase
         </span>
       </Link>
     </Container>

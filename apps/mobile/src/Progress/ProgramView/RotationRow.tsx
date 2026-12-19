@@ -1,4 +1,4 @@
-import { Session } from "@liftledger/shared";
+import { Session } from "@strengthbase/shared";
 import { View } from "react-native";
 import { SPACING } from "../../theme";
 import { AccordionRow } from "./AccordionRow";

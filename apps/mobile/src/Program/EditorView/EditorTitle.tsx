@@ -1,4 +1,4 @@
-import { useProgram } from "@liftledger/api-client";
+import { useProgram } from "@strengthbase/api-client";
 import { View } from "react-native";
 import { Text, useTheme } from "react-native-paper";
 import { FONT, SPACING } from "../../theme";

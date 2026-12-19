@@ -1,5 +1,5 @@
 import { mutate } from "swr";
-import type { TimerSettings, User } from "@liftledger/shared";
+import type { TimerSettings, User } from "@strengthbase/shared";
 import { useGet, usePatch } from "../fetcher";
 import { useCurrentUserId } from "./me";
 import { propagateUserToCaches } from "./users";

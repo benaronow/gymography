@@ -1,6 +1,6 @@
-## Production image for @liftledger/api (Fastify + tsx).
+## Production image for @strengthbase/api (Fastify + tsx).
 ## Build context is the monorepo root because the API imports the
-## @liftledger/shared workspace package by source.
+## @strengthbase/shared workspace package by source.
 FROM node:24-slim AS base
 WORKDIR /app
 
@@ -33,4 +33,4 @@ EXPOSE 4000
 
 # `start` runs `tsx src/index.ts` and reads config from the environment
 # (Fly secrets), not from .env.local.
-CMD ["yarn", "workspace", "@liftledger/api", "start"]
+CMD ["yarn", "workspace", "@strengthbase/api", "start"]

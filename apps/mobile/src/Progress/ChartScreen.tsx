@@ -1,4 +1,4 @@
-import { useExerciseSelection } from "@liftledger/api-client";
+import { useExerciseSelection } from "@strengthbase/api-client";
 import { RouteProp, useRoute } from "@react-navigation/native";
 import { useEffect, useState } from "react";
 import { View } from "react-native";

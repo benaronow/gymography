@@ -1,19 +1,19 @@
 import { Container } from "react-bootstrap";
 
 const EFFECTIVE_DATE = "07/01/2026";
-const CONTACT_EMAIL = "liftledgerteam@gmail.com";
+const CONTACT_EMAIL = "support@strengthbase.app";
 
 export const Privacy = () => (
   <Container style={{ maxWidth: 760, padding: "3.5rem 1rem 4rem" }}>
-    <h1>Privacy Policy for LiftLedger</h1>
+    <h1>Privacy Policy for Strengthbase</h1>
     <p style={{ color: "var(--color-text-muted)" }}>
       <strong>Effective date:</strong> {EFFECTIVE_DATE}
     </p>
 
     <p>
-      This Privacy Policy explains how LiftLedger ("we," "us," or "the app")
-      collects, uses, and protects your information when you use the LiftLedger
-      mobile application. By using LiftLedger, you agree to the practices
+      This Privacy Policy explains how Strengthbase ("we," "us," or "the app")
+      collects, uses, and protects your information when you use the Strengthbase
+      mobile application. By using Strengthbase, you agree to the practices
       described below.
     </p>
 
@@ -98,7 +98,7 @@ export const Privacy = () => (
     </p>
     <p>
       We may disclose information if required to do so by law, or to protect the
-      rights, safety, or property of LiftLedger or its users.
+      rights, safety, or property of Strengthbase or its users.
     </p>
 
     <h2>Data Retention</h2>
@@ -119,7 +119,7 @@ export const Privacy = () => (
 
     <h2>Children's Privacy</h2>
     <p>
-      LiftLedger is not directed to children under the age of 13 (or the minimum
+      Strengthbase is not directed to children under the age of 13 (or the minimum
       age required in your jurisdiction), and we do not knowingly collect
       personal information from children. If you believe a child has provided us
       with personal information, please contact us so we can remove it.

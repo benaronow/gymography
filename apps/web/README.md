@@ -1,13 +1,13 @@
-# @liftledger/web
+# @strengthbase/web
 
-LiftLedger's public marketing site (Vite + React 19 + React Router v7), served
-at `liftledger.app`. Two routes:
+Strengthbase's public marketing site (Vite + React 19 + React Router v7), served
+at `strengthbase.app`. Two routes:
 
 - `/` — marketing landing page
 - `/privacy` — privacy policy (the URL referenced from App Store Connect)
 
-The dependencies from the old in-browser app (`@liftledger/api-client`,
-`@liftledger/shared`, `@auth0/auth0-react`, recharts, swr, etc.) are kept in
+The dependencies from the old in-browser app (`@strengthbase/api-client`,
+`@strengthbase/shared`, `@auth0/auth0-react`, recharts, swr, etc.) are kept in
 `package.json` for planned data-viewing features, but nothing in `src/` uses
 them yet.
 

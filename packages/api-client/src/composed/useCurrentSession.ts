@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import type { Exercise, Set } from "@liftledger/shared";
+import type { Exercise, Set } from "@strengthbase/shared";
 import { useProgram } from "../api/programs";
 
 export const isExerciseComplete = (exercise: Exercise) =>

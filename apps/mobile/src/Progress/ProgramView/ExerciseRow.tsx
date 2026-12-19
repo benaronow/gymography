@@ -1,4 +1,4 @@
-import { Exercise, Set } from "@liftledger/shared";
+import { Exercise, Set } from "@strengthbase/shared";
 import { View } from "react-native";
 import { EquipmentSelect } from "../../components/EquipmentSelect";
 import { ExerciseNameSelect } from "../../components/ExerciseNameSelect";

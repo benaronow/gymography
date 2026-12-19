@@ -1,5 +1,5 @@
 {
-  "name": "@liftledger/mobile",
+  "name": "@strengthbase/mobile",
   "version": "0.0.0",
   "private": true,
   "main": "index.ts",
@@ -22,8 +22,8 @@
   "dependencies": {
     "@babel/core": "^7.29.0",
     "@expo/vector-icons": "^15.0.2",
-    "@liftledger/api-client": "*",
-    "@liftledger/shared": "*",
+    "@strengthbase/api-client": "*",
+    "@strengthbase/shared": "*",
     "@react-native-async-storage/async-storage": "^3.1.1",
     "@react-native-community/datetimepicker": "9.1.0",
     "@react-native-masked-view/masked-view": "0.3.2",

@@ -1,4 +1,4 @@
-import { Exercise, isSameExercise } from "@liftledger/shared";
+import { Exercise, isSameExercise } from "@strengthbase/shared";
 
 export const computeProgress = (
   setIdx: number,

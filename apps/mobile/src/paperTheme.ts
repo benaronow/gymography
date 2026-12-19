@@ -1,4 +1,4 @@
-import { ColorPalette, DARK_COLORS, LIGHT_COLORS } from "@liftledger/shared";
+import { ColorPalette, DARK_COLORS, LIGHT_COLORS } from "@strengthbase/shared";
 import { MD3DarkTheme, MD3LightTheme, MD3Theme } from "react-native-paper";
 
 const buildColors = (p: ColorPalette, base: MD3Theme): MD3Theme["colors"] => ({

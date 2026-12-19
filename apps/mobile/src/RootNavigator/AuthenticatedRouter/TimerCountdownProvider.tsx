@@ -2,8 +2,8 @@ import {
   useClearTimerEnd,
   useTimerEnd,
   useTimerSettings,
-} from "@liftledger/api-client";
-import type { TimerAlarm } from "@liftledger/shared";
+} from "@strengthbase/api-client";
+import type { TimerAlarm } from "@strengthbase/shared";
 import {
   createContext,
   useCallback,

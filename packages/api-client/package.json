@@ -1,5 +1,5 @@
 {
-  "name": "@liftledger/api-client",
+  "name": "@strengthbase/api-client",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -9,7 +9,7 @@
     ".": "./src/index.ts"
   },
   "peerDependencies": {
-    "@liftledger/shared": "*",
+    "@strengthbase/shared": "*",
     "axios": "^1.7.9",
     "react": "^19.0.0",
     "swr": "^2.2.5"

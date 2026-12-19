@@ -3,7 +3,7 @@ import { Pressable, StyleSheet, View } from "react-native";
 import {
   useTimerSettings,
   useUpdateTimerSettings,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { useTheme } from "react-native-paper";
 import { ConfirmationDialog } from "../../../components/ConfirmationDialog";
 import { AppTextInput } from "../../../components/inputs";

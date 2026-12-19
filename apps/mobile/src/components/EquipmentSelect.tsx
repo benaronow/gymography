@@ -3,7 +3,7 @@ import {
   useAddEquipment,
   useEquipmentOptions,
   useOptionAvailability,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { ReactNode, useMemo } from "react";
 import { SearchableSelect } from "./SearchableSelect";
 

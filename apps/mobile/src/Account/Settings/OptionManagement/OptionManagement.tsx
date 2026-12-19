@@ -6,7 +6,7 @@ import { ManageEquipment } from "./ManageEquipment";
 import { ManageGyms } from "./ManageGyms";
 import { ManageUnits } from "./ManageUnits";
 import { UnitSelect } from "../../../components/UnitSelect";
-import { useDefaultUnit, useSetDefaultUnit } from "@liftledger/api-client";
+import { useDefaultUnit, useSetDefaultUnit } from "@strengthbase/api-client";
 
 export const OptionManagement = () => {
   const defaultUnit = useDefaultUnit();

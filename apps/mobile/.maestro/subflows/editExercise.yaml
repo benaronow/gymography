@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Edit an EXISTING exercise on the fly via FAB -> Edit Exercises -> pencil on
 # row IDX (only enabled while that exercise has no completed/skipped set).
 # NAME / EQUIPMENT / UNIT are each optional — pass '' to leave that field

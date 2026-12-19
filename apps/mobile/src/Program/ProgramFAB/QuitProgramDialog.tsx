@@ -1,4 +1,4 @@
-import { useQuitProgram } from "@liftledger/api-client";
+import { useQuitProgram } from "@strengthbase/api-client";
 import { useNavigation } from "@react-navigation/native";
 import { ConfirmationDialog } from "../../components/ConfirmationDialog";
 import type { TabNav } from "../../RootNavigator/types";

@@ -1,7 +1,7 @@
 import { View } from "react-native";
 import { Text, useTheme } from "react-native-paper";
 import { FONT, SPACING } from "../../theme";
-import { Program } from "@liftledger/shared";
+import { Program } from "@strengthbase/shared";
 import { MetricQuadrants } from "./MetricQuadrants";
 
 type Props = {

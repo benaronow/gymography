@@ -1,8 +1,8 @@
-import { Program } from "@liftledger/shared";
+import { Program } from "@strengthbase/shared";
 import { useNavigation } from "@react-navigation/native";
 import { useState } from "react";
 import { View, type LayoutChangeEvent } from "react-native";
-import { useCurrentSession } from "@liftledger/api-client";
+import { useCurrentSession } from "@strengthbase/api-client";
 import { Text, TouchableRipple, useTheme } from "react-native-paper";
 import { FONT, RADIUS, SPACING } from "../../../theme";
 import { TabNav } from "../../../RootNavigator/types";

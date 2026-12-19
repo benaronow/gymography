@@ -1,4 +1,4 @@
-import { useCurrentSession, useTimerEnd } from "@liftledger/api-client";
+import { useCurrentSession, useTimerEnd } from "@strengthbase/api-client";
 import { useEffect, useRef, useState } from "react";
 import {
   NativeScrollEvent,

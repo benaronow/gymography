@@ -1,7 +1,7 @@
 import {
   useExerciseNameOptions,
   useRemoveExerciseName,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { ExerciseNameSelect } from "../../../components/ExerciseNameSelect";
 import { ManageOptions } from "./ManageOptions";
 

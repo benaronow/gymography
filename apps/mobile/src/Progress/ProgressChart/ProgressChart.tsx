@@ -1,5 +1,5 @@
-import { useCompletedExercises, useMe } from "@liftledger/api-client";
-import { type CompletedExercise, type Set } from "@liftledger/shared";
+import { useCompletedExercises, useMe } from "@strengthbase/api-client";
+import { type CompletedExercise, type Set } from "@strengthbase/shared";
 import dayjs from "dayjs";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { LayoutChangeEvent, View } from "react-native";

@@ -1,5 +1,5 @@
 import type { FastifyInstance } from "fastify";
-import type { TimerSettings } from "@liftledger/shared";
+import type { TimerSettings } from "@strengthbase/shared";
 import { authorizeCaller } from "../../../auth";
 import { getTimerSettings } from "./getTimerSettings";
 import { updateTimerSettings } from "./updateTimerSettings";

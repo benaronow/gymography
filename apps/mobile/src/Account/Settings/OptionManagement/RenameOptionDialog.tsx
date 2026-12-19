@@ -4,7 +4,7 @@ import {
   useRenameEquipment,
   useRenameUnit,
   useRenameGym,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { useEffect, useMemo, useState } from "react";
 import { Pressable, View } from "react-native";
 import { Text, useTheme } from "react-native-paper";

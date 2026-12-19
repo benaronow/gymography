@@ -1,8 +1,8 @@
-# @liftledger/mobile
+# @strengthbase/mobile
 
-LiftLedger mobile client — Expo (SDK 56) + React Native, React Navigation,
-auth via `react-native-auth0`. Consumes the same `@liftledger/api-client` and
-`@liftledger/shared` packages as the web app; only the UI is platform-specific.
+Strengthbase mobile client — Expo (SDK 56) + React Native, React Navigation,
+auth via `react-native-auth0`. Consumes the same `@strengthbase/api-client` and
+`@strengthbase/shared` packages as the web app; only the UI is platform-specific.
 
 ## ⚠️ This needs a native dev build, not Expo Go
 
@@ -25,9 +25,9 @@ into the bundle at build time):
 
 | Var | Purpose |
 |-----|---------|
-| `EXPO_PUBLIC_AUTH0_DOMAIN` | Auth0 tenant domain (`auth.liftledger.app`) |
+| `EXPO_PUBLIC_AUTH0_DOMAIN` | Auth0 tenant domain (`auth.strengthbase.app`) |
 | `EXPO_PUBLIC_AUTH0_CLIENT_ID` | The Auth0 **Native** application's client ID |
-| `EXPO_PUBLIC_AUTH0_AUDIENCE` | API identifier (`https://api.liftledger.app`) |
+| `EXPO_PUBLIC_AUTH0_AUDIENCE` | API identifier (`https://api.strengthbase.app`) |
 | `EXPO_PUBLIC_API_URL` | API base URL (`https://localhost:4000` in dev) |
 
 ### Auth0 setup (one-time)
@@ -38,8 +38,8 @@ Native app's settings add these **Allowed Callback URLs** and **Allowed Logout
 URLs** (react-native-auth0 hardcodes the `.auth0` scheme suffix at runtime):
 
 ```
-app.liftledger.mobile.auth0://auth.liftledger.app/ios/app.liftledger.mobile/callback
-app.liftledger.mobile.auth0://auth.liftledger.app/android/app.liftledger.mobile/callback
+app.strengthbase.client.auth0://auth.strengthbase.app/ios/app.strengthbase.client/callback
+app.strengthbase.client.auth0://auth.strengthbase.app/android/app.strengthbase.client/callback
 ```
 
 ## Run
@@ -83,7 +83,7 @@ reload). **This resets if you erase the simulator** — re-run the command.
   provider + `SWRConfig` + `initApiClient`. It mirrors web's `AppProviders.tsx`;
   the only difference is `getToken` pulls the access token from
   react-native-auth0's `getCredentials()` instead of web's `getAccessTokenSilently()`.
-- Everything downstream — every `@liftledger/api-client` hook, every derived
+- Everything downstream — every `@strengthbase/api-client` hook, every derived
   value — is unchanged from web.
 - `app.config.ts` is the dynamic Expo config (identifiers, scheme, Auth0 plugin),
   pulling Auth0 values from `EXPO_PUBLIC_*` env.

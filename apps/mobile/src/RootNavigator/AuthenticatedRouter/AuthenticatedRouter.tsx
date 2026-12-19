@@ -4,7 +4,7 @@ import {
 } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { useAuth0 } from "react-native-auth0";
-import { useAuth0Profile, useMe, useTimerEnd } from "@liftledger/api-client";
+import { useAuth0Profile, useMe, useTimerEnd } from "@strengthbase/api-client";
 import { useTheme } from "react-native-paper";
 import { AvatarButton } from "./AvatarButton";
 import { ConnectionError } from "./ConnectionError";

@@ -1,8 +1,8 @@
 import type { FastifyInstance } from "fastify";
-import UserModel from "@liftledger/shared/models/user";
-import ProgramModel from "@liftledger/shared/models/program";
-import type { Program, Exercise, CompletedExercise } from "@liftledger/shared";
-import { getCompletedSessionsInProgram } from "@liftledger/shared";
+import UserModel from "@strengthbase/shared/models/user";
+import ProgramModel from "@strengthbase/shared/models/program";
+import type { Program, Exercise, CompletedExercise } from "@strengthbase/shared";
+import { getCompletedSessionsInProgram } from "@strengthbase/shared";
 import { authorizeCaller } from "../auth";
 
 type IdParams = { id: string };

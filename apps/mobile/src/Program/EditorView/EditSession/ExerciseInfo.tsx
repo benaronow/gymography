@@ -2,14 +2,14 @@ import {
   useProgram,
   useCompletedExercises,
   CurrentExercisesState,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import {
   Exercise,
   getNewSetsFromLatest,
   getNewWarmupSetsFromLatest,
   getUnitLabel,
   getUpdatedExercise,
-} from "@liftledger/shared";
+} from "@strengthbase/shared";
 import { useCallback, useMemo } from "react";
 import { View } from "react-native";
 import { Text } from "react-native-paper";

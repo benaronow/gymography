@@ -1,4 +1,4 @@
-import { useRequestPasswordReset } from "@liftledger/api-client";
+import { useRequestPasswordReset } from "@strengthbase/api-client";
 import { View } from "react-native";
 import { Text, useTheme } from "react-native-paper";
 import { ConfirmationDialog } from "../../../../components/ConfirmationDialog";

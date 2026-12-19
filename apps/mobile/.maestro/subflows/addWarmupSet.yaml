@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Add an add-on WARMUP set at WEIGHT x REPS via the Sets header "+". The "+"
 # adds a warmup (not a working set) whenever every existing warmup is logged,
 # none was skipped, and no working set has been started — including when the

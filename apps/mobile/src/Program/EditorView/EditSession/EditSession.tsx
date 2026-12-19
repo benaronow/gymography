@@ -1,5 +1,5 @@
-import { useMe } from "@liftledger/api-client";
-import { Exercise } from "@liftledger/shared";
+import { useMe } from "@strengthbase/api-client";
+import { Exercise } from "@strengthbase/shared";
 import { useState } from "react";
 import { View } from "react-native";
 import { SPACING } from "../../../theme";

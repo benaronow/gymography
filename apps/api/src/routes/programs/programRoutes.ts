@@ -1,5 +1,5 @@
 import type { FastifyInstance } from "fastify";
-import type { Program } from "@liftledger/shared";
+import type { Program } from "@strengthbase/shared";
 import { authorizeCaller } from "../../auth";
 import { createProgram } from "./createProgram";
 import { quitProgram } from "./quitProgram";

@@ -1,4 +1,4 @@
-import { useMe, useUpdateMyName } from "@liftledger/api-client";
+import { useMe, useUpdateMyName } from "@strengthbase/api-client";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ProfileTextInput } from "../profileInputs";
 

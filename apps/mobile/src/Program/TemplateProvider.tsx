@@ -1,4 +1,4 @@
-import { Program } from "@liftledger/shared";
+import { Program } from "@strengthbase/shared";
 import {
   createContext,
   Dispatch,

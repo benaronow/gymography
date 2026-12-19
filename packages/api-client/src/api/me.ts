@@ -1,5 +1,5 @@
 import { mutate } from "swr";
-import type { User } from "@liftledger/shared";
+import type { User } from "@strengthbase/shared";
 import { useGet, usePatch, usePost, useDelete } from "../fetcher";
 
 export interface Auth0Profile {

@@ -1,5 +1,5 @@
-import { isExerciseComplete, useCurrentSession } from "@liftledger/api-client";
-import type { Exercise } from "@liftledger/shared";
+import { isExerciseComplete, useCurrentSession } from "@strengthbase/api-client";
+import type { Exercise } from "@strengthbase/shared";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Animated, AppState, Easing, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";

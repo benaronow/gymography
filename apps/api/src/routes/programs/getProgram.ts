@@ -1,5 +1,5 @@
 import type { FastifyReply } from "fastify";
-import ProgramModel from "@liftledger/shared/models/program";
+import ProgramModel from "@strengthbase/shared/models/program";
 
 export const getProgram = async ({
   reply,

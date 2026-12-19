@@ -1,6 +1,6 @@
-# @liftledger/api
+# @strengthbase/api
 
-LiftLedger backend — Fastify + Mongoose, with Auth0 RS256 bearer-token auth
+Strengthbase backend — Fastify + Mongoose, with Auth0 RS256 bearer-token auth
 (JWKS verified via `get-jwks`). Serves both the web and mobile clients.
 
 ## Prerequisites
@@ -19,7 +19,7 @@ Create `apps/api/.env.local` (gitignored; loaded via `tsx --env-file`).
 |-----|----------|---------|
 | `MONGODB_URI` | ✓ | Mongo connection string |
 | `AUTH0_AUDIENCE` | ✓ | API identifier; tokens must carry this `aud` |
-| `AUTH0_ISSUER_BASE_URL` | ✓ | Token issuer (`https://auth.liftledger.app/`) |
+| `AUTH0_ISSUER_BASE_URL` | ✓ | Token issuer (`https://auth.strengthbase.app/`) |
 | `PORT` | — | Listen port (default `4000`) |
 | `AUTH0_DOMAIN` | — | Tenant domain; password-reset flow |
 | `AUTH0_CLIENT_ID` | — | Client ID used for password-reset + verification emails (the **SPA** app) |
@@ -56,5 +56,5 @@ yarn dev
 - Auth: every protected route requires a valid RS256 bearer token. A subset of
   `/users/me` operations additionally call the Auth0 **Management API** using
   the M2M credentials — so those need `AUTH0_MGMT_*` + `AUTH0_TENANT_DOMAIN`.
-- Models live in `@liftledger/shared/models` (server-only Mongoose schemas);
+- Models live in `@strengthbase/shared/models` (server-only Mongoose schemas);
   the mobile/web clients never import that sub-path.

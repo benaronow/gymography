@@ -1,7 +1,7 @@
 import {
   useEquipmentOptions,
   useRemoveEquipment,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { EquipmentSelect } from "../../../components/EquipmentSelect";
 import { ManageOptions } from "./ManageOptions";
 

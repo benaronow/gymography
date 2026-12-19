@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Reset BEFORE the run (not only after) so a previous crashed run can't leave
 # stale data that breaks this one. The teardown at the end keeps prod tidy.
 # API_URL defaults to local; pass INTERNAL_SECRET on the CLI.

@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Log one set as completed at the given WEIGHT x REPS (covers both plain
 # completions and "e" edits from the doc — same action, we always target the
 # actual values). Params: SET (0-based index within the exercise), WEIGHT, REPS.

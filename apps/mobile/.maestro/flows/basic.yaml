@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Smallest possible end-to-end check: does the dev-build E2E login work and does
 # the app reach the authenticated home screen? No data setup, no teardown — this
 # only proves the harness (button -> password-realm login -> API-verified token

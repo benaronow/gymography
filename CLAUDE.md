@@ -1,4 +1,4 @@
-# LiftLedger
+# Strengthbase
 
 ## Package manager
 

@@ -1,6 +1,6 @@
 import { PropsWithChildren, useRef } from "react";
 import { useAuth0 } from "react-native-auth0";
-import { initApiClient } from "@liftledger/api-client";
+import { initApiClient } from "@strengthbase/api-client";
 import { env } from "../config/env";
 
 export const ApiClientProvider = ({ children }: PropsWithChildren) => {

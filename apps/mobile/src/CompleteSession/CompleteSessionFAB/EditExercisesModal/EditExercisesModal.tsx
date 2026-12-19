@@ -1,4 +1,4 @@
-import { Program, Session, Exercise } from "@liftledger/shared";
+import { Program, Session, Exercise } from "@strengthbase/shared";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Animated,
@@ -23,7 +23,7 @@ import {
   useCurrentSession,
   useMe,
   useUpdateUserProgram,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { AddRow } from "../../../components/AddRow";
 import { Badge } from "../../../components/Badge";
 import { ConfirmationDialog } from "../../../components/ConfirmationDialog";

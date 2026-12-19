@@ -1,4 +1,4 @@
-import type { User } from "@liftledger/shared";
+import type { User } from "@strengthbase/shared";
 import { usePut } from "../fetcher";
 import { useMe } from "./me";
 import {

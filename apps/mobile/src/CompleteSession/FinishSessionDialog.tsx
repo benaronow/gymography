@@ -1,4 +1,4 @@
-import { Program } from "@liftledger/shared";
+import { Program } from "@strengthbase/shared";
 import { useNavigation } from "@react-navigation/native";
 import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { useCallback } from "react";
@@ -8,7 +8,7 @@ import {
   useUpdateUserProgram,
   useTimerEnd,
   useClearTimerEnd,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { ConfirmationDialog } from "../components/ConfirmationDialog";
 import type { RootStackParamList } from "../RootNavigator/types";
 import { useSnackbar } from "../providers/SnackbarProvider";

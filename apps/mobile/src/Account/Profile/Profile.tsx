@@ -1,4 +1,4 @@
-import { useMe } from "@liftledger/api-client";
+import { useMe } from "@strengthbase/api-client";
 import {
   Keyboard,
   ScrollView,

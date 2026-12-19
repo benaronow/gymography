@@ -1,4 +1,4 @@
-import { useGymOptions, useRemoveGym } from "@liftledger/api-client";
+import { useGymOptions, useRemoveGym } from "@strengthbase/api-client";
 import { GymSelect } from "../../../components/GymSelect";
 import { ManageOptions } from "./ManageOptions";
 

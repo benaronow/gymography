@@ -1,5 +1,5 @@
-import UserModel from "@liftledger/shared/models/user";
-import ProgramModel from "@liftledger/shared/models/program";
+import UserModel from "@strengthbase/shared/models/user";
+import ProgramModel from "@strengthbase/shared/models/program";
 
 export type OptionField =
   | { field: "options.exerciseNames"; exerciseKey: "name" }

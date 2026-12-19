@@ -2,7 +2,7 @@ import {
   CompletedExercisesResponse,
   Program,
   getNewSetsFromLatest,
-} from "@liftledger/shared";
+} from "@strengthbase/shared";
 
 export const templateFromProgram = (
   program: Program,

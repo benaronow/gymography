@@ -1,11 +1,11 @@
 import type { FastifyReply } from "fastify";
-import UserModel from "@liftledger/shared/models/user";
-import ProgramModel from "@liftledger/shared/models/program";
+import UserModel from "@strengthbase/shared/models/user";
+import ProgramModel from "@strengthbase/shared/models/program";
 import {
   DEFAULT_EXERCISE_NAMES,
   DEFAULT_EXERCISE_EQUIPMENT,
   DEFAULT_UNITS,
-} from "@liftledger/shared";
+} from "@strengthbase/shared";
 import { env } from "../../env";
 
 // Merge defaults with seed-specific extras, case-insensitively de-duped, so the
@@ -17,7 +17,7 @@ const withDefaults = (defaults: string[], extras: string[]): string[] => {
 
 // --- E2E seed data ---------------------------------------------------------
 // Variant "test1" (the default): the Rotation-1 "Initial" program from the
-// manual LiftLedger test doc (Test 1), used to put the regression user in a
+// manual Strengthbase test doc (Test 1), used to put the regression user in a
 // known starting state before the Maestro logging flow runs. A real program
 // holds only the rotations created so far (one to start) with `length` as the
 // target; the API's update route generates and appends each next rotation from

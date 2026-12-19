@@ -1,10 +1,10 @@
-import { TimerPresets } from "@liftledger/shared";
+import { TimerPresets } from "@strengthbase/shared";
 import {
   useMe,
   useSetTimerEnd,
   useTimerSettings,
   useUpdateTimerSettings,
-} from "@liftledger/api-client";
+} from "@strengthbase/api-client";
 import { useEffect, useState } from "react";
 import { View } from "react-native";
 import { Button, IconButton, useTheme } from "react-native-paper";

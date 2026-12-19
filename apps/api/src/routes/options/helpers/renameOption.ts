@@ -1,5 +1,5 @@
 import type { FastifyReply } from "fastify";
-import ProgramModel from "@liftledger/shared/models/program";
+import ProgramModel from "@strengthbase/shared/models/program";
 import { getOptions } from "./getOptions";
 import { populatedUser, type OptionField, type UserDoc } from "./shared";
 

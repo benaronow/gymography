@@ -1,4 +1,4 @@
-import { useAddUnit, useUnitOptions } from "@liftledger/api-client";
+import { useAddUnit, useUnitOptions } from "@strengthbase/api-client";
 import { ReactNode } from "react";
 import { SearchableSelect } from "./SearchableSelect";
 

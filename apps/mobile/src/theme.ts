@@ -1,6 +1,6 @@
 // Spacing / typography / radius scale shared across the mobile UI, so screens
 // and primitives don't sprinkle magic numbers. Colors live in COLORS
-// (@liftledger/shared) — this only covers layout dimensions.
+// (@strengthbase/shared) — this only covers layout dimensions.
 export const SPACING = {
   xs: 4,
   sm: 8,

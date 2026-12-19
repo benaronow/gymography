@@ -20,7 +20,7 @@ interface ThemePreferenceValue {
   setPreference: (pref: ThemePreference) => void;
 }
 
-const STORAGE_KEY = "@liftledger/theme";
+const STORAGE_KEY = "@strengthbase/theme";
 
 const ThemePreferenceContext = createContext<ThemePreferenceValue>({
   scheme: "dark",

@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Rename one option from the Account > Settings > Exercise Options managers.
 # Assumes the Settings tab of the Account screen is already on screen. Opens
 # the MANAGER sheet ("Exercises" | "Equipment" | "Gyms" | "Units"), filters to

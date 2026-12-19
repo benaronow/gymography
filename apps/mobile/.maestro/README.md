@@ -36,7 +36,7 @@ Both must be set or `/internal/e2e/reset` returns 503.
 ### 3. Mobile env (`apps/mobile/.env.local`, NOT committed)
 ```
 EXPO_PUBLIC_API_URL=https://localhost:4000
-EXPO_PUBLIC_E2E_EMAIL=e2e@liftledger.app
+EXPO_PUBLIC_E2E_EMAIL=e2e@strengthbase.app
 EXPO_PUBLIC_E2E_PASSWORD=<the test user's password>
 ```
 
@@ -46,7 +46,7 @@ yarn mobile:ios:e2e   # installs the E2E dev build (EXPO_PUBLIC_E2E=1) on the si
 ```
 The `:e2e` variant is what surfaces the **E2E Sign In** button; a plain
 `yarn mobile:ios` build won't show it. Once the dev client is installed, later
-runs only need Metro in E2E mode — `yarn workspace @liftledger/mobile start:e2e`
+runs only need Metro in E2E mode — `yarn workspace @strengthbase/mobile start:e2e`
 (no native rebuild).
 If the API uses the mkcert self-signed cert, trust it in the booted simulator:
 ```
@@ -188,7 +188,7 @@ Dashboard (Home), Progress (chart — pick an exercise), Program, and Complete D
 rather drive it through Maestro against a persistent DB — e.g. `api:start:local`
 on the prod Atlas — but the in-memory path above needs no secret and no seed step.)
 
-### programCompletionTest (from LiftLedger Test.pdf)
+### programCompletionTest (from Strengthbase Test.pdf)
 
 Seeds the Test-1 Week-1 program and logs the "W1-A" actuals — completing sets
 with edited weight/reps and skipping sets — across all three days:

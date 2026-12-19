@@ -1,5 +1,5 @@
-import { Program } from "@liftledger/shared";
-import { useUpdateHistoricalProgram } from "@liftledger/api-client";
+import { Program } from "@strengthbase/shared";
+import { useUpdateHistoricalProgram } from "@strengthbase/api-client";
 import {
   createContext,
   Dispatch,

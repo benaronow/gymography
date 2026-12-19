@@ -1,4 +1,4 @@
-import { useMe, useProgramSummaries } from "@liftledger/api-client";
+import { useMe, useProgramSummaries } from "@strengthbase/api-client";
 import { useState } from "react";
 import { ScrollView, View } from "react-native";
 import { Text, useTheme } from "react-native-paper";

@@ -1,4 +1,4 @@
-appId: app.liftledger.mobile
+appId: app.strengthbase.client
 # Skip one WARMUP set. Same dialog as skipSet.yaml, but targets the warmup
 # chip row. Param: SET (0-based index within the exercise's warmups).
 ---
